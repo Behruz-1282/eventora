@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2700" viewBox="0 0 1440 2700">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08152f"/><stop offset="1" stop-color="#142b55"/></linearGradient>
+ <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5b7cff"/><stop offset="1" stop-color="#31c7d5"/></linearGradient>
+ <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb84d"/><stop offset="1" stop-color="#ff6b4a"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#071126" flood-opacity=".18"/></filter>
+ <style>
+ .sans{font-family:Inter,Arial,sans-serif}.muted{fill:#8c9ab7}.ink{fill:#17233e}.white{fill:#fff}
+ .h1{font:700 54px Inter,Arial,sans-serif}.h2{font:700 34px Inter,Arial,sans-serif}.body{font:400 20px Inter,Arial,sans-serif}.small{font:400 16px Inter,Arial,sans-serif}.bold{font:700 20px Inter,Arial,sans-serif}
+ </style>
+</defs>
+<!-- PAGE 1 -->
+<rect width="1440" height="900" fill="#f3f6fc"/>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<circle cx="1260" cy="90" r="260" fill="#314f99" opacity=".24"/><circle cx="1130" cy="760" r="300" fill="#20c5cf" opacity=".08"/>
+<rect x="72" y="52" width="54" height="54" rx="17" fill="url(#hero)"/><path d="M88 68h22v25H88z M93 62v12 M105 62v12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="144" y="91" class="white sans" font-size="29" font-weight="700">EVENTORA</text>
+<text x="1070" y="87" class="white small">Tadbirlar</text><text x="1185" y="87" fill="#a9badb" class="small">Taqvim</text><rect x="1290" y="56" width="94" height="46" rx="23" fill="#fff"/><text x="1337" y="85" text-anchor="middle" class="ink small" font-weight="700">Kirish</text>
+<text x="82" y="235" fill="#78e2e4" class="sans" font-size="18" font-weight="700" letter-spacing="4">MAKTAB HAYOTI • BIR JOYDA</text>
+<text x="78" y="320" class="white h1">Har bir kun —</text><text x="78" y="386" class="white h1">yangi taassurot.</text>
+<text x="82" y="445" fill="#c4d0e8" class="body">Maktabdagi tadbirlar, musobaqalar va uchrashuvlarni</text><text x="82" y="477" fill="#c4d0e8" class="body">kuzating. Hech bir muhim sanani o‘tkazib yubormang.</text>
+<rect x="82" y="525" width="210" height="62" rx="18" fill="url(#orange)"/><text x="187" y="564" text-anchor="middle" class="white bold">Tadbirlarni ko‘rish →</text>
+<rect x="312" y="525" width="176" height="62" rx="18" fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".35"/><text x="400" y="564" text-anchor="middle" class="white bold">Taqvim</text>
+<!-- floating event card -->
+<g filter="url(#shadow)"><rect x="790" y="190" width="520" height="510" rx="34" fill="#fff"/></g>
+<rect x="824" y="224" width="452" height="220" rx="24" fill="url(#hero)"/>
+<circle cx="1165" cy="295" r="82" fill="#fff" opacity=".12"/><circle cx="1200" cy="365" r="45" fill="#fff" opacity=".12"/>
+<text x="862" y="278" fill="#e9ffff" class="small" font-weight="700" letter-spacing="2">KEYINGI TADBIR</text>
+<text x="862" y="335" class="white sans" font-size="38" font-weight="700">Ilm-fan</text><text x="862" y="380" class="white sans" font-size="38" font-weight="700">festivalı</text>
+<rect x="862" y="400" width="130" height="28" rx="14" fill="#fff" fill-opacity=".2"/><text x="927" y="420" text-anchor="middle" class="white" font-size="14">BARCHA SINF</text>
+<text x="850" y="493" class="ink h2" font-size="26">Payshanba, 19-dekabr</text><text x="850" y="532" class="muted body">10:00 — 14:00  ·  Faollar zali</text>
+<line x1="850" y1="562" x2="1250" y2="562" stroke="#e8edf5" stroke-width="2"/>
+<circle cx="874" cy="610" r="22" fill="#fff0df"/><text x="874" y="617" text-anchor="middle" fill="#ed8742" class="bold">!</text><text x="913" y="606" class="ink bold">Ro‘yxatdan o‘tish ochiq</text><text x="913" y="632" class="muted small">Joylar soni cheklangan</text>
+<text x="82" y="790" fill="#8ea2ca" class="small">01 / 03</text><text x="82" y="840" fill="#fff" class="small">EVENTORA — MAKTAB TADBIRLARI PLATFORMASI</text>
+<!-- PAGE 2 -->
+<rect y="900" width="1440" height="900" fill="#f4f6fb"/>
+<rect x="0" y="900" width="1440" height="112" fill="#fff"/>
+<rect x="72" y="929" width="48" height="48" rx="15" fill="url(#hero)"/><path d="M86 942h20v22H86z M90 937v10 M102 937v10" stroke="#fff" stroke-width="2.5" fill="none"/>
+<text x="136" y="962" class="ink sans" font-size="25" font-weight="700">EVENTORA</text><text x="1070" y="960" class="muted small">Bosh sahifa</text><text x="1190" y="960" fill="#4d6fe9" class="small" font-weight="700">Tadbirlar</text><circle cx="1350" cy="953" r="23" fill="#edf1ff"/><text x="1350" y="960" text-anchor="middle" fill="#526fe5" class="bold">L</text>
+<text x="80" y="1088" class="ink h2">Tadbirlar taqvimi</text><text x="80" y="1127" class="muted body">Maktabdagi barcha reja va uchrashuvlar shu yerda.</text>
+<rect x="80" y="1170" width="1280" height="560" rx="28" fill="#fff" filter="url(#shadow)"/>
+<text x="120" y="1232" class="ink sans" font-size="28" font-weight="700">Dekabr 2026</text>
+<rect x="1160" y="1194" width="78" height="42" rx="13" fill="#f1f4fa"/><text x="1199" y="1221" text-anchor="middle" class="ink bold">‹</text><rect x="1248" y="1194" width="78" height="42" rx="13" fill="#f1f4fa"/><text x="1287" y="1221" text-anchor="middle" class="ink bold">›</text>
+{''}
+<text x="165" y="1290" text-anchor="middle" class="muted small" font-weight="700">Du</text>
+<text x="333" y="1290" text-anchor="middle" class="muted small" font-weight="700">Se</text>
+<text x="501" y="1290" text-anchor="middle" class="muted small" font-weight="700">Ch</text>
+<text x="669" y="1290" text-anchor="middle" class="muted small" font-weight="700">Pa</text>
+<text x="837" y="1290" text-anchor="middle" class="muted small" font-weight="700">Ju</text>
+<text x="1005" y="1290" text-anchor="middle" class="muted small" font-weight="700">Sh</text>
+<text x="1173" y="1290" text-anchor="middle" class="muted small" font-weight="700">Ya</text>
+<rect x="120" y="1310" width="90" height="58" rx="14" fill="#fff"/><text x="165" y="1346" text-anchor="middle" class="ink body">1</text>
+<rect x="288" y="1310" width="90" height="58" rx="14" fill="#fff"/><text x="333" y="1346" text-anchor="middle" class="ink body">2</text>
+<rect x="456" y="1310" width="90" height="58" rx="14" fill="#fff"/><text x="501" y="1346" text-anchor="middle" class="ink body">3</text>
+<rect x="624" y="1310" width="90" height="58" rx="14" fill="#fff"/><text x="669" y="1346" text-anchor="middle" class="ink body">4</text>
+<rect x="792" y="1310" width="90" height="58" rx="14" fill="#eef2ff"/><text x="837" y="1346" text-anchor="middle" class="ink body">5</text>
+<circle cx="867" cy="1324" r="5" fill="#5977f2"/>
+<rect x="960" y="1310" width="90" height="58" rx="14" fill="#fff"/><text x="1005" y="1346" text-anchor="middle" class="ink body">6</text>
+<rect x="1128" y="1310" width="90" height="58" rx="14" fill="#fff"/><text x="1173" y="1346" text-anchor="middle" class="ink body">7</text>
+<rect x="120" y="1385" width="90" height="58" rx="14" fill="#fff"/><text x="165" y="1421" text-anchor="middle" class="ink body">8</text>
+<rect x="288" y="1385" width="90" height="58" rx="14" fill="#fff"/><text x="333" y="1421" text-anchor="middle" class="ink body">9</text>
+<rect x="456" y="1385" width="90" height="58" rx="14" fill="#fff"/><text x="501" y="1421" text-anchor="middle" class="ink body">10</text>
+<rect x="624" y="1385" width="90" height="58" rx="14" fill="#fff"/><text x="669" y="1421" text-anchor="middle" class="ink body">11</text>
+<rect x="792" y="1385" width="90" height="58" rx="14" fill="#eef2ff"/><text x="837" y="1421" text-anchor="middle" class="ink body">12</text>
+<circle cx="867" cy="1399" r="5" fill="#5977f2"/>
+<rect x="960" y="1385" width="90" height="58" rx="14" fill="#fff"/><text x="1005" y="1421" text-anchor="middle" class="ink body">13</text>
+<rect x="1128" y="1385" width="90" height="58" rx="14" fill="#fff"/><text x="1173" y="1421" text-anchor="middle" class="ink body">14</text>
+<rect x="120" y="1460" width="90" height="58" rx="14" fill="#fff"/><text x="165" y="1496" text-anchor="middle" class="ink body">15</text>
+<rect x="288" y="1460" width="90" height="58" rx="14" fill="#fff"/><text x="333" y="1496" text-anchor="middle" class="ink body">16</text>
+<rect x="456" y="1460" width="90" height="58" rx="14" fill="#fff"/><text x="501" y="1496" text-anchor="middle" class="ink body">17</text>
+<rect x="624" y="1460" width="90" height="58" rx="14" fill="#fff"/><text x="669" y="1496" text-anchor="middle" class="ink body">18</text>
+<rect x="792" y="1460" width="90" height="58" rx="14" fill="#eef2ff"/><text x="837" y="1496" text-anchor="middle" class="ink body">19</text>
+<circle cx="867" cy="1474" r="5" fill="#5977f2"/>
+<rect x="960" y="1460" width="90" height="58" rx="14" fill="#fff"/><text x="1005" y="1496" text-anchor="middle" class="ink body">20</text>
+<rect x="1128" y="1460" width="90" height="58" rx="14" fill="#fff"/><text x="1173" y="1496" text-anchor="middle" class="ink body">21</text>
+<rect x="120" y="1535" width="90" height="58" rx="14" fill="#fff"/><text x="165" y="1571" text-anchor="middle" class="ink body">22</text>
+<rect x="288" y="1535" width="90" height="58" rx="14" fill="#fff"/><text x="333" y="1571" text-anchor="middle" class="ink body">23</text>
+<rect x="456" y="1535" width="90" height="58" rx="14" fill="#eef2ff"/><text x="501" y="1571" text-anchor="middle" class="ink body">24</text>
+<circle cx="531" cy="1549" r="5" fill="#ff9853"/>
+<rect x="624" y="1535" width="90" height="58" rx="14" fill="#fff"/><text x="669" y="1571" text-anchor="middle" class="ink body">25</text>
+<rect x="792" y="1535" width="90" height="58" rx="14" fill="#fff"/><text x="837" y="1571" text-anchor="middle" class="ink body">26</text>
+<rect x="960" y="1535" width="90" height="58" rx="14" fill="#fff"/><text x="1005" y="1571" text-anchor="middle" class="ink body">27</text>
+<rect x="1128" y="1535" width="90" height="58" rx="14" fill="#fff"/><text x="1173" y="1571" text-anchor="middle" class="ink body">28</text>
+<rect x="120" y="1610" width="90" height="58" rx="14" fill="#fff"/><text x="165" y="1646" text-anchor="middle" class="ink body">29</text>
+<rect x="288" y="1610" width="90" height="58" rx="14" fill="#fff"/><text x="333" y="1646" text-anchor="middle" class="ink body">30</text>
+<rect x="456" y="1610" width="90" height="58" rx="14" fill="#fff"/><text x="501" y="1646" text-anchor="middle" class="ink body">31</text>
+<rect x="1050" y="1260" width="270" height="420" rx="22" fill="#f7f9fd"/>
+<text x="1080" y="1305" class="ink bold">Muhim sanalar</text>
+<rect x="1080" y="1330" width="50" height="54" rx="12" fill="#e9edff"/><text x="1105" y="1353" text-anchor="middle" fill="#5874ee" font-size="13">DEK</text><text x="1105" y="1374" text-anchor="middle" fill="#5874ee" font-size="19" font-weight="700">05</text><text x="1148" y="1352" class="ink small" font-weight="700">Kitobxonlik kuni</text><text x="1148" y="1375" class="muted" font-size="14">09:30 · Kutubxona</text>
+<line x1="1080" y1="1405" x2="1290" y2="1405" stroke="#e2e8f2"/>
+<rect x="1080" y="1422" width="50" height="54" rx="12" fill="#fff0e4"/><text x="1105" y="1445" text-anchor="middle" fill="#ef8d4b" font-size="13">DEK</text><text x="1105" y="1466" text-anchor="middle" fill="#ef8d4b" font-size="19" font-weight="700">19</text><text x="1148" y="1444" class="ink small" font-weight="700">Ilm-fan festivali</text><text x="1148" y="1467" class="muted" font-size="14">10:00 · Faollar zali</text>
+<line x1="1080" y1="1498" x2="1290" y2="1498" stroke="#e2e8f2"/>
+<rect x="1080" y="1515" width="50" height="54" rx="12" fill="#e6f8f7"/><text x="1105" y="1538" text-anchor="middle" fill="#1caaa8" font-size="13">DEK</text><text x="1105" y="1559" text-anchor="middle" fill="#1caaa8" font-size="19" font-weight="700">24</text><text x="1148" y="1537" class="ink small" font-weight="700">Yangi yil bayrami</text><text x="1148" y="1560" class="muted" font-size="14">12:00 · Sport zal</text>
+<rect x="1080" y="1600" width="210" height="48" rx="14" fill="#526ff0"/><text x="1185" y="1631" text-anchor="middle" class="white small" font-weight="700">Barcha tadbirlar →</text>
+<text x="82" y="1760" fill="#9aa6bd" class="small">02 / 03</text>
+<!-- PAGE 3 -->
+<rect y="1800" width="1440" height="900" fill="#edf2fb"/>
+<rect x="0" y="1800" width="1440" height="112" fill="#fff"/>
+<rect x="72" y="1829" width="48" height="48" rx="15" fill="url(#hero)"/><text x="136" y="1862" class="ink sans" font-size="25" font-weight="700">EVENTORA</text><text x="1120" y="1860" class="muted small">Tadbir tafsilotlari</text>
+<text x="80" y="2000" class="ink h2">Tadbir haqida</text><text x="80" y="2040" class="muted body">Batafsil ma’lumot va qatnashish uchun ro‘yxatdan o‘ting.</text>
+<rect x="80" y="2080" width="800" height="500" rx="30" fill="#fff" filter="url(#shadow)"/>
+<rect x="112" y="2112" width="736" height="210" rx="22" fill="url(#hero)"/>
+<circle cx="720" cy="2190" r="88" fill="#fff" opacity=".12"/><circle cx="790" cy="2260" r="45" fill="#fff" opacity=".14"/>
+<text x="150" y="2170" fill="#e6ffff" class="small" font-weight="700" letter-spacing="2">19-DEKABR • 2026</text><text x="150" y="2230" class="white sans" font-size="42" font-weight="700">Ilm-fan festivali</text><text x="150" y="2275" fill="#e6ffff" class="body">Kashfiyotlar, tajribalar va yangi g‘oyalar kuni</text>
+<text x="132" y="2380" class="ink bold">Tadbir dasturi</text>
+<circle cx="145" cy="2425" r="7" fill="#5977f2"/><text x="170" y="2432" class="ink body">10:00 — Ochilish marosimi</text>
+<circle cx="145" cy="2475" r="7" fill="#31bfc8"/><text x="170" y="2482" class="ink body">11:00 — O‘quvchilar loyihalari ko‘rgazmasi</text>
+<circle cx="145" cy="2525" r="7" fill="#ff9853"/><text x="170" y="2532" class="ink body">13:00 — Viktorina va taqdirlash</text>
+<rect x="920" y="2080" width="440" height="500" rx="30" fill="#fff" filter="url(#shadow)"/>
+<text x="964" y="2140" class="ink h2" font-size="27">Qatnashish</text><text x="964" y="2180" class="muted small">Joyingizni oldindan band qiling.</text>
+<text x="964" y="2240" class="muted small">ISM VA FAMILIYA</text><rect x="964" y="2255" width="350" height="54" rx="13" fill="#f3f6fb"/><text x="984" y="2290" class="muted body">Ismingizni kiriting</text>
+<text x="964" y="2350" class="muted small">SINF</text><rect x="964" y="2365" width="350" height="54" rx="13" fill="#f3f6fb"/><text x="984" y="2400" class="muted body">Masalan, 8-A</text>
+<text x="964" y="2460" class="muted small">ALOQA EMAILI</text><rect x="964" y="2475" width="350" height="54" rx="13" fill="#f3f6fb"/><text x="984" y="2510" class="muted body">email@example.com</text>
+<rect x="964" y="2540" width="350" height="58" rx="16" fill="url(#orange)"/><text x="1139" y="2577" text-anchor="middle" class="white bold">Ro‘yxatdan o‘tish →</text>
+<text x="82" y="2660" fill="#9aa6bd" class="small">03 / 03</text>
+</svg>
